@@ -1,6 +1,6 @@
-# music-viz score catalogue
+# Hearframe score catalogue
 
-This repository holds only releases: the score catalogue that the music-viz app reads to suggest a score for the recording you are playing. It has no code. The app and the tools that build a release live in a separate repository.
+This repository holds only releases: the score catalogue that the Hearframe app (formerly music-viz) reads to suggest a score for the recording you are playing. It has no code. The app and the tools that build a release live in a separate repository.
 
 ## What a release holds
 
@@ -34,6 +34,6 @@ Each score keeps its own licence when it goes into a release.
 
 - CC0 and Public Domain scores may be used for anything.
 - CC BY and CC BY-SA scores may be used with credit; changed versions of CC BY-SA scores keep that licence.
-- CC BY-NC-SA scores may be shared and changed with credit, under the same licence, and not for commercial use. music-viz is free, and neither the app nor these releases are sold.
+- CC BY-NC-SA scores may be shared and changed with credit, under the same licence, and not for commercial use. Hearframe is free, and neither the app nor these releases are sold.
 
 If you made one of these scores and want its credit changed or the score removed, open an issue.
