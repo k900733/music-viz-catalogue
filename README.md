@@ -25,6 +25,7 @@ Every score keeps its source and licence, and the app shows both wherever it off
 | [KernScores](https://github.com/craigsapp) | Craig Stuart Sapp, CCARH, Stanford University | CC BY-NC-SA 4.0 |
 | [The Mutopia Project](https://www.mutopiaproject.org) | Mutopia's volunteer typesetters; each piece names its own | Public Domain, CC BY-SA 2.5 to 4.0, CC BY 3.0 |
 | [PDMX](https://zenodo.org/records/15571083) | Phillip Long, Zachary Novack, Taylor Berg-Kirkpatrick and Julian McAuley, from scores shared on MuseScore | CC0 1.0, Public Domain |
+| [IMSLP](https://imslp.org) scans read by optical music recognition (since release 2026.12.17-omr) | The editions on IMSLP, read by the Legato 2 model and checked against a recording by the Hearframe author; each score names its IMSLP file and, where the licence asks, the editor or typesetter | Public Domain, or the Creative Commons licence IMSLP gives the file (CC BY 3.0 for the K. 466 transcription by Gory) |
 
 The app's About page shows how many editions each source gives in the installed release.
 
